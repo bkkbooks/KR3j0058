@@ -1,0 +1,80 @@
+canonical_identifier: bkk:krp/KR3j0058/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3j0058/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 日損齋筆記
+  date: '2015-08-24 23:21:24.661893'
+  source:
+    repository: kanripo
+    path: KR3j0058
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3j0058_000-WYG.yaml, hash: 'sha256:22d5e0c798eee86100bd1ec754e858c7cb8c07181893a438ef949d0987f43b58'}
+  - {seq: 1, filename: KR3j0058_001-WYG.yaml, hash: 'sha256:8df7e0f6e2754383740ef405b3cb0fc9b5c215100089356fa5598a999828b20a'}
+  - {seq: 2, filename: KR3j0058_002-WYG.yaml, hash: 'sha256:bbea0963e07f7ef4cbcfbc1bf5bdf76a6f86645a97e7225a2e6000dcfd24a105'}
+  - {seq: 3, filename: KR3j0058_003-WYG.yaml, hash: 'sha256:9ddbec3fc2a57e4e3967a90a0e6ba816601f43bc8f7a92bee8957c5918d3a0e9'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3j0058_000-WYG.markers.yaml, hash: 'sha256:f99001b7b9121cb6cd5f431d233ef02c46681abf8a0e0e8b373682cafe7327ca'}
+  - {seq: 1, role: markers, filename: assets/KR3j0058_001-WYG.markers.yaml, hash: 'sha256:8f1029d7fe3b37a7bf31140b32a570434f5cc796b36ca7a76b756cd5cdcc98b9'}
+  - {seq: 2, role: markers, filename: assets/KR3j0058_002-WYG.markers.yaml, hash: 'sha256:779413f1923e1fb5d9db2ae3f75b6582a3015ef324882a8916be6bcedb264ffe'}
+  - {seq: 3, role: markers, filename: assets/KR3j0058_003-WYG.markers.yaml, hash: 'sha256:862cd88519194146e44db101cb8084c0472ad2ee5abe201c88357d0945cbce22'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3j0058_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 354
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3j0058_WYG_000-3a
+    span:
+    - body
+    - 354
+    - 959
+  label: 原序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3j0058_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 5351
+  label: 日損齋筆記
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3j0058_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 3371
+  label: 附録
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3j0058_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 565
+  label: 後序
+  type: section
+  level: 1
+hash: sha256:445e88b24647da0d9b6bdc3bf6cd50309a4bdd65145a0726f4c6d8ffec7c9bd7
