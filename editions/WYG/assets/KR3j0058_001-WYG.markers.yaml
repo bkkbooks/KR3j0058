@@ -438,6 +438,7 @@ markers:
       ', id: KR3j0058_WYG_001-bkkkrnewl106}
   - {type: line-break, offset: 1804, content: '', id: KR3j0058_WYG_001-6b08}
   - {type: punctuation, offset: 1812, content: (, id: KR3j0058_WYG_001-bkkpn1}
+  - {type: voice, offset: 1812, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 1813, content: /, id: KR3j0058_WYG_001-bkkpn2}
   - {type: punctuation, offset: 1813, content: ), id: KR3j0058_WYG_001-bkkpn3}
   - {type: 'kr:newline', offset: 1815, content: '
@@ -1158,9 +1159,11 @@ markers:
       ', id: KR3j0058_WYG_001-bkkkrnewl285}
   - {type: line-break, offset: 4950, content: '', id: KR3j0058_WYG_001-16b07}
   - {type: punctuation, offset: 4965, content: (, id: KR3j0058_WYG_001-bkkpn4}
+  - {type: voice, offset: 4965, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 4966, content: /, id: KR3j0058_WYG_001-bkkpn5}
   - {type: punctuation, offset: 4966, content: ), id: KR3j0058_WYG_001-bkkpn6}
   - {type: punctuation, offset: 4970, content: (, id: KR3j0058_WYG_001-bkkpn7}
+  - {type: voice, offset: 4970, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 4971, content: /, id: KR3j0058_WYG_001-bkkpn8}
   - {type: punctuation, offset: 4971, content: ), id: KR3j0058_WYG_001-bkkpn9}
   - {type: 'kr:newline', offset: 4971, content: '
@@ -1168,6 +1171,7 @@ markers:
       ', id: KR3j0058_WYG_001-bkkkrnewl286}
   - {type: line-break, offset: 4971, content: '', id: KR3j0058_WYG_001-16b08}
   - {type: punctuation, offset: 4972, content: (, id: KR3j0058_WYG_001-bkkpn10}
+  - {type: voice, offset: 4972, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 4974, content: /, id: KR3j0058_WYG_001-bkkpn11}
   - {type: punctuation, offset: 4974, content: ), id: KR3j0058_WYG_001-bkkpn12}
   - {type: 'kr:newline', offset: 4992, content: '
@@ -1332,4 +1336,4 @@ markers:
 
       ', id: KR3j0058_WYG_001-bkkkrnewl323}
   back: []
-hash: sha256:8f1029d7fe3b37a7bf31140b32a570434f5cc796b36ca7a76b756cd5cdcc98b9
+hash: sha256:9d271fbb5565cfa3b12e2edfb5237ecd512657544f6d608fb9cd2b90755b7fa3
